@@ -1,4 +1,4 @@
-Every Gym Leader can be rematched except Giovanni.
+Every Gym Leader can be rematched after beating the game except Giovanni.
 
 # Brock
 Location: Pewter City
