@@ -25,5 +25,3 @@ Team:
 Team:
 - Gyarados (51), Exeggutor (52), Charizard (53), Seadra (54), Dragonite (55)
 - Gyarados (71), Exeggutor (72), Charizard (73), Seadra (74), Dragonite (75)
-
-Team:
