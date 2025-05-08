@@ -1,4 +1,4 @@
-Your rival will be able to be rematched after you become champion. Your rival's team differs based on what starter you chose
+Your rival's team differs based on what starter you chose.
 
 Level Caps:
 - Oak's Lab: 5
@@ -9,7 +9,6 @@ Level Caps:
 - Silph Co: 36
 - Route 22 (8 badges): 51
 - Champion: 55
-- Champion rematch: 75
 
 Oak's Lab:
 Bulbasaur (5)
@@ -50,8 +49,3 @@ Champion:
 - Vileplume (55), Gengar (55), Alakazam (55), Pidgeot (55), Raichu (55), Blastoise (55)
 - Fearow (55), Gengar (55), Alakazam (55), Slowbro (55), Raichu (55), Charizard (55)
 - Victreebel (55), Gengar (55), Alakazam (55), Gyarados (55), Raichu (55), Venusaur (55)
-
-Rematch:
-- Vileplume (75), Gengar (75), Alakazam (75), Pidgeot (75), Raichu (75), Blastoise (75)
-- Fearow (75), Gengar (75), Alakazam (75), Slowbro (75), Raichu (75), Charizard (75)
-- Victreebel (75), Gengar (75), Alakazam (75), Gyarados (75), Raichu (75), Venusaur (75)
