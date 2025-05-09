@@ -1,3 +1,5 @@
+TO-DO: format to be readable
+
 | Name       | Level | Move           |
 |------------|-------|----------------|
 | Bulbasaur  | 1     | Tackle         |
