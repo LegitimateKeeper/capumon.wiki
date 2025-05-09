@@ -1,3 +1,5 @@
+TO-DO: format to be readable
+
 | Route 1         |            |       |   | Route 2         |            |       |   | Route 3         |            |       |   | Route 4         |            |       |   | Route 5         |            |       |
 |-----------------|------------|-------|---|-----------------|------------|-------|---|-----------------|------------|-------|---|-----------------|------------|-------|---|-----------------|------------|-------|
 | Percentage      | Pokemon    | Level |   | Percentage      | Pokemon    | Level |   | Percentage      | Pokemon    | Level |   | Percentage      | Pokemon    | Level |   | Percentage      | Pokemon    | Level |
