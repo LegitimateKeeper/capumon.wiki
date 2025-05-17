@@ -11,9 +11,9 @@ Level Caps:
 - Champion: 55
 
 Oak's Lab:
-Bulbasaur (5)
-Charmander (5)
-Squirtle (5)
+- Bulbasaur (5)
+- Charmander (5)
+- Squirtle (5)
 
 Route 22:
 - Mankey (6), Spearow (6), Bulbasaur (9)
