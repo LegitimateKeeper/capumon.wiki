@@ -42,8 +42,8 @@
 | 4%              | Krabby     | 21    |   | 4%              | Tauros     | 29    |   | 4%              | Tauros     | 29    |   | 4%              | Tauros     | 29    |   | 4%              | Tauros     | 29    |
 | 1%              | Diglett    | 20    |   | 1%              | Snorlax    | 30    |   | 1%              | Snorlax    | 30    |   | 1%              | Snorlax    | 30    |   | 1%              | Snorlax    | 30    |
 
-| Route 16        |            |       |   | Route 17        |            |       |   | Route 18        |            |       |   | Fishing         |            |       |   | Surfing         |            |       |
-|-----------------|------------|-------|---|-----------------|------------|-------|---|-----------------|------------|-------|---|-----------------|------------|-------|---|-----------------|------------|-------|
+| Route 16        |            |       |   | Route 17        |            |       |   | Route 18        |            |       |
+|-----------------|------------|-------|---|-----------------|------------|-------|---|-----------------|------------|-------|
 | Percentage      | Pokemon    | Level |   | Percentage      | Pokemon    | Level |   | Percentage      | Pokemon    | Level |   | Percentage      | Pokemon    | Level |   | Percentage      | Pokemon    | Level |
 | 20%             | Pidgeotto  | 25    |   | 20%             | Pidgeotto  | 25    |   | 20%             | Pidgeotto  | 25    |   | Old Rod         | Magikarp   | 5     |   | 20%             | Tentacool  | 25    |
 | 20%             | Raticate   | 25    |   | 20%             | Raticate   | 25    |   | 20%             | Raticate   | 25    |   | Good Rod        | Tentacool  | 15    |   | 20%             | Goldeen    | 25    |
@@ -69,6 +69,21 @@
 | 5%              | Bellsprout | 3     |   | 5%              | Bellsprout | 3     |   | 5%              | Victreebel | 50    |   | 5%              | Jigglypuff | 17    |   | 5%              | Jigglypuff | 17    |
 | 4%              | Eevee      | 5     |   | 4%              | Eevee      | 5     |   | 4%              | Eeevee     | 50    |   | 4%              | Drowzee    | 17    |   | 4%              | Drowzee    | 17    |
 | 1%              | Farfetch'd | 5     |   | 1%              | Farfetch'd | 5     |   | 1%              | Farfetch'd | 50    |   | 1%              | Kadabra    | 18    |   | 1%              | Kadabra    | 18    |
+
+| Fishing     |            |        |   | Surfing     |            |       |
+|-------------|------------|--------|---|-------------|------------|-------|
+| Percentage  | Pokemon    | Level  |   | Percentage  | Pokemon    | Level |
+| Old Rod     | Magikarp   | 5      |   | 20%         | Tentacool  | 25    |
+| Good Rod    | Tentacool  | 15     |   | 20%         | Goldeen    | 25    |
+| Good Rod    | Goldeen    | 15     |   | 15%         | Staryu     | 25    |
+| Super Rod   | Staryu     | 25     |   | 10%         | Seel       | 25    |
+| Super Rod   | Krabby     | 25     |   | 10%         | Shellder   | 25    |
+| Super Rod   | Poliwag    | 25     |   | 10%         | Magikarp   | 25    |
+| Super Rod   | Horsea     | 25     |   | 5%          | Poliwag    | 25    |
+|             |            |        |   | 5%          | Krabby     | 25    |
+|             |            |        |   | 4%          | Horsea     | 30    |
+|             |            |        |   | 1%          | Seadra     | 35    |
+
 
 # Dungeons
 
