@@ -38,7 +38,7 @@ Pokémon Stats:
 | Nidoking   | Poison          | 90  | 100    | 80      | 90    | 80      | 440   |
 | Clefairy   | Normal          | 70  | 50     | 50      | 40    | 60      | 270   |
 | Clefable   | Normal          | 100 | 70     | 80      | 60    | 90      | 400   |
-| Vulpix     | Fire/Ghost      | 40  | 50     | 40      | 70    | 70      | 270   |
+| Vulpix     | Fire/Fire      | 40  | 50     | 40      | 70    | 70      | 270   |
 | Ninetales  | Fire/Ghost      | 80  | 80     | 80      | 100   | 100     | 440   |
 | Jigglypuff | Normal          | 120 | 50     | 20      | 20    | 30      | 240   |
 | Wigglytuff | Normal          | 140 | 70     | 50      | 50    | 50      | 360   |
