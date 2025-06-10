@@ -29,8 +29,8 @@ Location: Celadon City
 Level Cap: 27, 66
 
 Team:
-- Tangela (26), Vileplume (27), Victreebel (27)
-- Tangela (63), Vileplume (64), Victreebel (64), Exeggutor (66)
+- Tangela (26), Victreebel (27), Vileplume (28)
+- Tangela (63), Victreebel (64), Vileplume (65), Exeggutor (66)
 
 # Koga
 Location: Fuschia City
