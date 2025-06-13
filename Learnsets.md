@@ -711,14 +711,8 @@
 |------------|-------|----------------|
 | Chansey    | 1     | Softboiled     |
 |            | 1     | Growth         |
-|            | 6     | Sing           |
-|            | 10    | Pound          |
-|            | 15    | Quick Attack   |
-|            | 20    | Swift          |
-|            | 25    | Hypnosis       |
-|            | 30    | Dream Eater    |
-|            | 35    | Recover        |
-|            | 40    | Rest           |
+|            | 1     | Recover        |
+|            | 1     | Rest           |
 
 | Name       | Level | Move           |
 |------------|-------|----------------|
