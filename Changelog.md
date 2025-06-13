@@ -22,3 +22,4 @@ This is a list of features or changes not explicitly mentioned on any other page
 - Articuno, Zapdos, and Moltres will be found at level 60, Mew will be found at level 50, and Mewtwo at level 70. The existing legendary locations are unchanged.
 - Mew is obtained by obtaining the completion certificate from the GameFreak Developer in the Celadon Mansion.
 - The player can obtain both fossils in Mt. Moon, and both Hitmons in the Saffron Dojo. Lapras in Silph Co. has been replaced with Porygon.
+- TMs and HMs are removed. Moves in Generation 1 were not varied enough for TMs to be necessary, and it shows when almost half the TMs are Normal-Type. I might change my mind on this in the future but I found the original selection of TMs to be lackluster and generally I found changing the TMs annoying.
