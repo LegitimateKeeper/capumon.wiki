@@ -30,7 +30,7 @@ Team:
 
 # Lt. Surge
 Location: Vermillion City
-Level Cap: 15, 20, 25, 30, 35, 40, 45, 65
+Level Cap: 15, 20, 25, 30, 35, 40, 45, 66
 
 Team:
 - Magnemite (11), Voltorb   (11), Pikachu (15)
