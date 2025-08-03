@@ -1,7 +1,9 @@
 Every Gym Leader can be fought in any order except Giovanni, who must be fought last. Every Gym Leader can be rematched after beating the game except Giovanni.
 
 # Brock
+
 Location: Pewter City
+
 Level Cap: 14, 19, 24, 30, 35, 40, 45, 60
 
 Team:
@@ -15,7 +17,9 @@ Team:
 - Golem    (57), Onix (59), Rhydon  (60)
 
 # Misty
+
 Location: Cerulean City
+
 Level Cap: 15, 20, 25, 30, 35, 40, 45 65
 
 Team:
@@ -29,22 +33,27 @@ Team:
 - Seaking (61), Golduck (63), Vaporeon (64), Starmie (65)
 
 # Lt. Surge
+
 Location: Vermillion City
+
 Level Cap: 15, 20, 25, 30, 35, 40, 45, 66
 
 Team:
 - Magnemite (11), Voltorb   (11), Pikachu (15)
 - Magnemite (16), Voltorb   (16), Pikachu (20)
 - Magnemite (21), Voltorb   (21), Raichu  (25)
-- Magnemite (26), Voltorb   (26), Raichu  (30) 
+- Magnemite (26), Voltorb   (26), Raichu  (30)
 - Magneton  (31), Electrode (31), Jolteon (34), Raichu(35)
 - Magneton  (36), Electrode (36), Jolteon (39), Raichu(40)
 - Magneton  (41), Electrode (41), Jolteon (44), Raichu(45)
 - Magneton  (62), Electrode (62), Jolteon (65), Raichu (66)
 
 # Erika
+
 Location: Celadon City
+
 Level Cap: 13, 18, 22, 28, 34, 39, 44, 66
+
 
 Team:
 - Tangela (11), Bellsprout (12), Oddish (12)
@@ -57,8 +66,11 @@ Team:
 - Tangela (63), Victreebel (64), Vileplume (65), Exeggutor (66)
 
 # Koga
+
 Location: Fuschia City
+
 Level Cap: 15, 20, 25, 30, 35, 40, 45, 68
+
 
 Team:
 - Ekans    (13), Grimer (14), Koffing (15)
@@ -71,7 +83,9 @@ Team:
 - Arbok    (66), Golbat  (66), Muk    (66), Weezing (67), Venomoth (68)
 
 # Sabrina
+
 Location: Saffron City
+
 Level Cap: 20, 25, 30, 35, 40, 45, 69
 
 Team:
@@ -85,7 +99,9 @@ Team:
 - Hypno   (65), Gengar   (66), Slowbro  (67), Mr. Mime (68), Alakazam (69)
 
 # Blaine
+
 Location: Cinnabar Island
+
 Level Cap: 15, 20, 25, 30, 35, 40, 45, 70
 
 Team:
@@ -99,7 +115,9 @@ Team:
 - Ninetales (66), Arcanine  (66), Magmar (67), Flareon (69), Rapidash (70)
 
 # Giovanni
+
 Location: Viridian City
+
 Level Cap: 50
 
 Team:
