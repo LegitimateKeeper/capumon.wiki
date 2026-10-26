@@ -43,9 +43,9 @@ Team:
 - Magnemite (16), Voltorb   (16), Pikachu (20)
 - Magnemite (21), Voltorb   (21), Raichu  (25)
 - Magnemite (26), Voltorb   (26), Raichu  (30)
-- Magneton  (31), Electrode (31), Jolteon (34), Raichu(35)
-- Magneton  (36), Electrode (36), Jolteon (39), Raichu(40)
-- Magneton  (41), Electrode (41), Jolteon (44), Raichu(45)
+- Magneton  (31), Electrode (31), Jolteon (34), Raichu (35)
+- Magneton  (36), Electrode (36), Jolteon (39), Raichu (40)
+- Magneton  (41), Electrode (41), Jolteon (44), Raichu (45)
 - Magneton  (62), Electrode (62), Jolteon (65), Raichu (66)
 
 # Erika
@@ -78,8 +78,8 @@ Team:
 - Arbok    (23), Golbat (23), Grimer  (24), Koffing (25)
 - Arbok    (28), Golbat (28), Grimer  (29), Koffing (30)
 - Arbok    (33), Golbat (33), Grimer  (34), Weezing (35)
-- Arbok    (38), Golbat  (38), Muk    (39), Weezing  (40)
-- Arbok    (43), Golbat  (43), Muk    (44), Weezing  (45)
+- Arbok    (38), Golbat  (38), Muk    (39), Weezing (40)
+- Arbok    (43), Golbat  (43), Muk    (44), Weezing (45)
 - Arbok    (66), Golbat  (66), Muk    (66), Weezing (67), Venomoth (68)
 
 # Sabrina
