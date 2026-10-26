@@ -53,5 +53,5 @@ Level Caps:
 
 # Rematch:
 - Vileplume (75), Gengar (75), Alakazam (75), Pidgeot (75), Raichu (75), Blastoise (75)
-- Fearow (75), Gengar (75), Alakazam (75), Slowbro (75), Raichu (75), Charizard (75)
-- Victreebel (75), Gengar (75), Alakazam (75), Gyarados (75), Raichu (75), Venusaur (75)
+- Fearow (75), Gengar (75), Alakazam (75), Slowbro (75), Raichu (75), Venusaur (75)
+- Victreebel (75), Gengar (75), Alakazam (75), Gyarados (75), Raichu (75), Charizard (75)
