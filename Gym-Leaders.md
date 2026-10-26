@@ -29,7 +29,7 @@ Team:
 - Goldeen (26), Psyduck (28), Starmie  (30)
 - Seaking (31), Golduck (33), Starmie  (35)
 - Seaking (36), Golduck (38), Vaporeon (39), Starmie (40)
-- Seaking (41), Golduck (43), Vaporeon (39), Starmie (45)
+- Seaking (41), Golduck (43), Vaporeon (44), Starmie (45)
 - Seaking (61), Golduck (63), Vaporeon (64), Starmie (65)
 
 # Lt. Surge
