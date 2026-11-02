@@ -105,10 +105,10 @@ Location: Cinnabar Island
 Level Cap: 15, 20, 25, 30, 35, 40, 45, 70
 
 Team:
-- Vulpix    (11), Growlithe (11), Ponyta
-- Vulpix    (16), Growlithe (16), Ponyta
-- Vulpix    (21), Growlithe (21), Ponyta
-- Vulpix    (26), Growlithe (26), Ponyta
+- Vulpix    (11), Growlithe (11), Ponyta (15)
+- Vulpix    (16), Growlithe (16), Ponyta (20)
+- Vulpix    (21), Growlithe (21), Ponyta (25)
+- Vulpix    (26), Growlithe (26), Ponyta (30)
 - Ninetales (31), Arcanine  (31), Magmar (32), Ponyta   (35)
 - Ninetales (36), Arcanine  (36), Magmar (37), Rapidash (40)
 - Ninetales (41), Arcanine  (41), Magmar (42), Rapidash (45)
